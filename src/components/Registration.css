@@ -1,0 +1,165 @@
+.registration-section {
+  padding: var(--spacing-3xl) 0;
+  background-color: var(--color-primary);
+  color: var(--color-surface);
+}
+
+.registration-content {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--spacing-3xl);
+  align-items: center;
+}
+
+.registration-info h2 {
+  font-size: 2.5rem;
+  margin-bottom: var(--spacing-sm);
+  color: var(--color-surface);
+}
+
+.registration-info .text-gradient {
+  background: linear-gradient(135deg, var(--color-accent) 0%, var(--color-secondary) 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.registration-info .lead {
+  font-size: 1.25rem;
+  opacity: 0.9;
+  margin-bottom: var(--spacing-xl);
+}
+
+.req-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-lg);
+}
+
+.req-list li {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--spacing-md);
+  background: rgba(255, 255, 255, 0.1);
+  padding: var(--spacing-md);
+  border-radius: var(--radius-md);
+  backdrop-filter: blur(5px);
+  transition: transform var(--transition-normal);
+}
+
+.req-list li:hover {
+  transform: translateX(10px);
+}
+
+.req-icon {
+  font-size: 2rem;
+  background: rgba(255, 255, 255, 0.2);
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.req-text strong {
+  display: block;
+  font-size: 1.125rem;
+  margin-bottom: 0.25rem;
+}
+
+.req-text span {
+  opacity: 0.8;
+  font-size: 0.95rem;
+}
+
+.mt-4 {
+  margin-top: var(--spacing-xl);
+}
+
+/* ID Card Graphic */
+.registration-graphic {
+  display: flex;
+  justify-content: center;
+}
+
+.id-card {
+  background: var(--color-surface);
+  width: 100%;
+  max-width: 400px;
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  box-shadow: var(--shadow-xl);
+  transform: rotate(2deg);
+  transition: transform var(--transition-normal);
+}
+
+.id-card:hover {
+  transform: rotate(0deg) scale(1.05);
+}
+
+.id-header {
+  background: var(--color-primary-light);
+  color: white;
+  padding: var(--spacing-md);
+  font-weight: 800;
+  text-align: center;
+  letter-spacing: 2px;
+}
+
+.id-body {
+  padding: var(--spacing-xl);
+  display: flex;
+  gap: var(--spacing-lg);
+}
+
+.id-photo {
+  width: 100px;
+  height: 120px;
+  background: var(--color-bg);
+  border: 2px solid rgba(0,0,0,0.1);
+  border-radius: var(--radius-md);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 4rem;
+  color: var(--color-text-muted);
+}
+
+.id-details {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-md);
+  justify-content: center;
+}
+
+.id-line {
+  height: 12px;
+  background: var(--color-bg);
+  border-radius: var(--radius-full);
+}
+
+.w-100 { width: 100%; }
+.w-75 { width: 75%; }
+.w-50 { width: 50%; }
+
+.id-seal {
+  text-align: right;
+  padding: var(--spacing-md);
+  color: var(--color-accent);
+  font-weight: 700;
+  font-size: 1.25rem;
+  border-top: 1px dashed rgba(0,0,0,0.1);
+}
+
+@media (max-width: 768px) {
+  .registration-content {
+    grid-template-columns: 1fr;
+  }
+  
+  .id-card {
+    margin-top: var(--spacing-2xl);
+  }
+}
